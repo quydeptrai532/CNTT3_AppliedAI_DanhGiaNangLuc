@@ -1,7 +1,7 @@
 # Bài làm Applied AI
 
-Họ tên: (Điền họ tên của bạn)
-Mã sinh viên: (Điền mã sinh viên của bạn)
+Họ tên: Vi Trung Quý
+Mã sinh viên: B24DTCN379
 Lớp: CNTT3
 Repository: https://github.com/quydeptrai532/CNTT3_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Antigravity (Gemini)
